@@ -1,4 +1,4 @@
-# 机器学习理论大作业：基于LightGCN的图协同过滤推荐实验
+# 机器学习理论大作业
 ## 实验简介
 本实验基于ReChorus推荐系统框架完成复现，选取Grocery_and_Gourmet_Food、Beauty两个公开电商数据集。实现BPRMF、LightGCN两种协同过滤算法，采用BPR成对排序损失优化，使用Recall、NDCG作为评价指标。数据集由ReChorus框架提供。
 
