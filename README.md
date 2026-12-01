@@ -1,6 +1,6 @@
 # 机器学习理论大作业
 ## 实验简介
-本实验基于ReChorus推荐系统框架完成复现，选取Grocery_and_Gourmet_Food、Beauty两个公开电商数据集。实现BPRMF、LightGCN两种协同过滤算法，采用BPR成对排序损失优化，使用Recall、NDCG作为评价指标。数据集由ReChorus框架提供。
+本实验研读论文《Hyena Operator for Fast Sequential Recommendation》，基于ReChorus推荐实验框架，实现BPRMF、LightGCN两个经典协同过滤基线模型，在Grocery_and_Gourmet_Food、Beauty数据集上开展对比实验，学习推荐模型的评测范式与图卷积协同过滤的建模思路。
 
 ## 实验1：BPRMF 与 LightGCN 对比
 数据集：Grocery_and_Gourmet_Food
