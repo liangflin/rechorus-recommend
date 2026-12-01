@@ -37,6 +37,6 @@ LightGCN在Beauty数据集上取得最优Recall@20=0.0595，NDCG@20=0.0240。训
 - lightgcn_beauty.py：LightGCN图卷积协同过滤模型
 
 ## 环境依赖
-pandas
-numpy
+pandas<br>
+numpy<br>
 torch
