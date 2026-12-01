@@ -40,4 +40,5 @@ LightGCN在Beauty数据集上取得最优Recall@20=0.0595，NDCG@20=0.0240。训
 pandas
 numpy
 torch
+<img width="497" height="223" alt="image" src="https://github.com/user-attachments/assets/f0702646-75ff-4eea-a582-88558a60193e" />
 
